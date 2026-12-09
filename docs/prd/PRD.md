@@ -163,8 +163,9 @@ Flow detail (susunan layar, tombol, transisi) **[menunggu referensi]** hasil bed
 
 ## 8. Kebutuhan non-fungsional
 
-- **Offline-first**: baca, arti/tafsir, riwayat, dan tasmi' (model lokal) bekerja tanpa internet. Internet hanya untuk unduh audio/data tambahan.
-- **Ringan**: APK dan pemakaian RAM/CPU hemat; target lancar di HP kelas menengah ke bawah. Ukuran model AI lokal adalah penentu utama — perlu batas ukuran yang disepakati **[belum diputuskan]**.
+- **Offline-first**: baca, arti/tafsir, riwayat, dan tasmi' (model lokal) bekerja tanpa internet. Internet hanya untuk unduh audio/data tambahan dan unduhan model AI pertama kali.
+- **Model AI diunduh saat pertama tasmi'** **[diputuskan fahmy, 9 Desember 2026]**: model tidak dibundel di APK. Saat pengguna pertama membuka tasmi', aplikasi mengunduh model sekali dengan indikator progres dan verifikasi checksum, menyimpannya di penyimpanan lokal, lalu tasmi' berikutnya jalan offline penuh. Gagal unduh tidak boleh mengunci fitur lain.
+- **Ringan**: APK dan pemakaian RAM/CPU hemat; target lancar di HP kelas menengah ke bawah. Ukuran unduhan model adalah penentu utama pengalaman pertama tasmi' — perlu batas ukuran yang disepakati **[belum diputuskan]**.
 - **Privasi**: rekaman suara dan data hafalan diproses dan disimpan lokal; tidak dikirim ke server. Tanpa akun pada MVP.
 - **Akurasi teks**: teks Al-Qur'an, pemetaan halaman, terjemahan, tafsir dari sumber terverifikasi; kesalahan satu huruf pun tidak boleh.
 - **Latensi tasmi'**: penandaan posisi/kesalahan terasa langsung saat membaca (target di bawah ~1 detik setelah kata selesai diucapkan **[usulan target]**).

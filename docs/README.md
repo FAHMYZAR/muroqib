@@ -19,9 +19,11 @@ Hasil persiapan awal project (9 Desember 2026), dikerjakan paralel: bedah APK re
 4. **Kandidat model MVP:** sherpa-onnx + model Conformer-CTC khusus Quran ±19 MB int8 lisensi MIT. Risiko terbesarnya false alarm (bacaan benar ditandai salah) pada rekaman HP biasa, jadi ambang penilaian harus condong memaafkan dan wajib spike di HP nyata sebelum model dikunci.
 5. **Audio murottal tidak dibundel.** Tidak ada sumber qari terkenal berlisensi terbuka untuk bundel; strateginya streaming per ayat + unduh offline per surah/juz atas permintaan.
 
-## Keputusan yang menunggu fahmy
+## Keputusan fahmy
 
-- Model AI dibundel di APK atau diunduh saat pertama tasmi'.
+- **Model AI diunduh saat pertama tasmi'** (diputuskan 9 Desember 2026), tidak dibundel di APK. Konsekuensinya: APK awal tetap ringan, unduhan model sekali jalan dengan indikator progres dan verifikasi checksum, sesudah itu tasmi' jalan offline penuh dari penyimpanan lokal. Pengguna yang belum pernah membuka tasmi' tidak menanggung ukuran model.
+
+## Keputusan yang menunggu fahmy
 - Monetisasi (gratis/berbayar/iklan) — menentukan boleh tidaknya model berlisensi non-profit yang lebih akurat.
 - Konfirmasi lisensi data terjemahan/tafsir Kemenag ke LPMQ sebelum rilis.
 - Scaffold project Android dan urutan implementasi MVP.
