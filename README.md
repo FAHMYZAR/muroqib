@@ -4,7 +4,7 @@ Aplikasi Android untuk membaca, mendengarkan, dan menghafal Al-Qur'an, dengan AI
 
 Nama *muroqib* diambil dari kata Arab مراقب, yang berarti pengawas atau penjaga. Di aplikasi ini, peran itu dipegang AI yang mendengarkan bacaan pengguna, mengikuti posisi ayatnya, dan menandai bagian yang keliru, seperti guru yang menyemak setoran hafalan.
 
-> Status: tahap persiapan. Repo ini baru berisi dokumen konsep. Kode aplikasi belum dibuat.
+> Status: scaffold Flutter fase awal. Reader, navigasi, dan tema dasar sudah tersedia; pipeline data Quran, audio, database pengguna, dan AI tasmi' masih dikerjakan bertahap.
 
 ## Fitur utama
 
@@ -63,6 +63,20 @@ Urutan kasar, belum final:
 4. Database lokal untuk penanda, riwayat, dan target hafalan.
 5. Tasmi': pengenalan bacaan, pencocokan ayat, penandaan kesalahan.
 6. Memori AI: analisis riwayat kesalahan dan saran muraja'ah.
+
+## Build di lime
+
+Toolchain terverifikasi pada lime: Flutter 3.50.2, Dart 3.14.2, Android SDK platform 36, Build Tools 36.0.0, dan OpenJDK 21. Flutter SDK berada di `~/tools/flutter`, Android SDK di `~/tools/android-sdk`; jalankan `source .envrc` bila diperlukan.
+
+```bash
+flutter pub get
+flutter analyze
+flutter test
+flutter build apk --debug
+flutter build apk --release
+```
+
+Build debug yang terverifikasi: `build/app/outputs/flutter-apk/app-debug.apk`, 142 MB, SHA-256 `6792fb7971832be8626fe981852fb1f36dc20ac6ed1719b37637132c351cbe69`. Ukuran ini adalah scaffold Flutter/debug dan belum menjadi ukuran rilis final.
 
 ## Catatan
 
