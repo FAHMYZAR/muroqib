@@ -46,3 +46,16 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Downloaded data sources (fetch with scripts/fetch_sources.sh); the built
+# database is committed under assets/quran/.
+/data/sources/
+/data/built/
+/dist/
+# Local toolchain environment.
+/.envrc.local
+
+# Release signing material: never commit keystores or their passwords.
+/android/key.properties
+/android/app/*.jks
+/android/app/*.keystore

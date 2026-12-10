@@ -1,0 +1,16 @@
+# Template konfigurasi signing release Muroqib.
+#
+# Cara pakai:
+#   1. Salin file ini menjadi android/key.properties
+#   2. Buat keystore sendiri (ganti nama & alias sesuai keinginan):
+#        keytool -genkeypair -v \
+#          -keystore android/app/muroqib-release.jks \
+#          -keyalg RSA -keysize 2048 -validity 10000 \
+#          -alias muroqib
+#   3. Isi nilai di bawah. storeFile relatif terhadap android/app/.
+#
+# File android/key.properties dan *.jks TIDAK boleh di-commit.
+storePassword=GANTI_DENGAN_PASSWORD_ANDA
+keyPassword=GANTI_DENGAN_PASSWORD_ANDA
+keyAlias=muroqib
+storeFile=muroqib-release.jks
